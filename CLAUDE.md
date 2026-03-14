@@ -1,6 +1,6 @@
 # dev-environment-setup
 
-## Project Overview
+## Project Overview 
 Setting up an integrated developer environment on MacBook with VS Code, Claude Code, GitHub, and AWS.
 
 ## Workflow
