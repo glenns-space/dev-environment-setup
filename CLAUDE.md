@@ -18,7 +18,6 @@ Setting up an integrated developer environment on MacBook with VS Code, Claude C
 - AWS (CDK - TBD)
 
 ## Current Focus
-## Current Focus
 Epic 1 — MacBook Dev Environment
 - Stories 1.1, 1.2, 1.4 complete
 - Story 1.3 in progress: VS Code extensions not yet installed
